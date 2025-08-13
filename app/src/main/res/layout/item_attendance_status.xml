@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="5dp"
+    android:layout_margin="8dp"
+    android:background="@android:color/white">
+
+    <ImageView
+        android:id="@+id/imageViewProfilestatus"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:src="@drawable/male"
+        android:layout_gravity="center_vertical"
+        android:layout_marginEnd="10dp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Name"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingBottom="2dp"
+            android:textColor="@android:color/black" />
+
+        <TextView
+            android:id="@+id/tvRollNo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Roll No: 123"
+            android:textSize="14sp"
+            android:textColor="@android:color/black" />
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2025-08-01"
+            android:textSize="14sp"
+            android:textColor="@android:color/black" />
+
+        <LinearLayout
+            android:id="@+id/contactLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+
+            <ImageView
+                android:id="@+id/iconWhatsapp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginEnd="12dp"
+                android:src="@drawable/whatsapp" />
+
+            <ImageView
+                android:id="@+id/iconCall"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginEnd="12dp"
+                android:src="@drawable/call" />
+
+            <ImageView
+                android:id="@+id/iconMail"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/mail" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:text="Present"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/green"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp" />
+</LinearLayout>

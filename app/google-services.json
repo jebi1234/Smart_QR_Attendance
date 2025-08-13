@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "604305716127",
+    "project_id": "smart-qr-attendance-1",
+    "storage_bucket": "smart-qr-attendance-1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604305716127:android:06fcfe4e89548d83bf43aa",
+        "android_client_info": {
+          "package_name": "com.mahammadjabiulla.smartqrattendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhD5COkelzbPMCSDabEJM2g1I_49Cf8dU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
