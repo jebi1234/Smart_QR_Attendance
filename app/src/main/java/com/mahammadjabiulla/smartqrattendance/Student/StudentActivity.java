@@ -11,12 +11,15 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.applandeo.materialcalendarview.EventDay;
 import com.google.firebase.database.*;
 import com.mahammadjabiulla.smartqrattendance.Models.AttendanceStatusModel;
 import com.mahammadjabiulla.smartqrattendance.R;
 import com.mahammadjabiulla.smartqrattendance.Adapters.AttendanceStatusAdapter;
 import com.mahammadjabiulla.smartqrattendance.*;
 
+import java.text.ParseException;
+import java.text.SimpleDateFormat;
 import java.util.*;
 
 public class StudentActivity extends AppCompatActivity {
@@ -25,8 +28,7 @@ public class StudentActivity extends AppCompatActivity {
     private Spinner spinnerCourse, spinnerBatch;
     private TextView textViewFromDate, textViewToDate;
     private TextView textViewCounts;
-    private Button btnFetchAttendance,btnlogoout,btnmonthattedance;
-
+    private Button btnFetchAttendance,btnlogoout;
     private RecyclerView recyclerView;
     private AttendanceStatusAdapter adapter;
     SharedPreferences sharedPreferences;
@@ -50,9 +52,6 @@ public class StudentActivity extends AppCompatActivity {
         recyclerView = findViewById(R.id.recyclerViewAttendance);
         btnlogoout = findViewById(R.id.btnlogout);
 
-
-        btnmonthattedance = findViewById(R.id.btnmonthattendance);
-
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
         adapter = new AttendanceStatusAdapter(
                 this,
@@ -73,20 +72,11 @@ public class StudentActivity extends AppCompatActivity {
 
         btnFetchAttendance.setOnClickListener(v -> {
             fetchAttendanceData();
-
         });
 
         btnlogoout.setOnClickListener(v -> {
             LoginActivity.logoutUser(StudentActivity.this);
         });
-        btnmonthattedance.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Toast.makeText(StudentActivity.this, "Month attendace", Toast.LENGTH_SHORT).show();
-
-            }
-        });
-
     }
     private void showDatePickerDialog(boolean isFromDate) {
         final Calendar calendar = Calendar.getInstance();

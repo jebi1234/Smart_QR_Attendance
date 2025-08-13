@@ -44,8 +44,9 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="2025-08-01"
-            android:textSize="14sp"
-            android:textColor="@android:color/black" />
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/App_Color" />
 
         <LinearLayout
             android:id="@+id/contactLayout"

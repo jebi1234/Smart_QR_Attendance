@@ -13,6 +13,7 @@ googleGmsGoogleServices = "4.4.3"
 firebaseDatabase = "22.0.0"
 firebaseStorage = "22.0.0"
 materialCalendarview = "1.4.3"
+materialCalendarviewVersion = "2.0.1"
 
 [libraries]
 circleimageview = { module = "de.hdodenhof:circleimageview", version.ref = "circleimageview" }
@@ -27,6 +28,7 @@ constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayo
 firebase-database = { group = "com.google.firebase", name = "firebase-database", version.ref = "firebaseDatabase" }
 firebase-storage = { group = "com.google.firebase", name = "firebase-storage", version.ref = "firebaseStorage" }
 material-calendarview = { module = "com.prolificinteractive:material-calendarview", version.ref = "materialCalendarview" }
+prolificinteractive-material-calendarview = { module = "com.github.prolificinteractive:material-calendarview", version.ref = "materialCalendarviewVersion" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
